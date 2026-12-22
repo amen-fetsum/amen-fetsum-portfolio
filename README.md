@@ -18,7 +18,7 @@ Selected Projects
 - KIYA LEATHER — Website development.
 - artisan-leather — Digital showroom, built and deployed.
 - lumina-wellness-spa — Website development, built and deployed.
-- Alshifa Recovery — Website development, built and deployed.
+- aura wellness spa — Website development, built and deployed.
 
 Other Work and Exploration
 
