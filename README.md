@@ -11,12 +11,12 @@ I build responsive, user-focused websites and digital experiences. My work combi
 - Frontend: HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS
 - Programming: Java (basic)
 - Web Development: Responsive design, interactive user experiences, website architecture, inquiry forms, backend logic, and data handling
-- Workflow: AI-assisted development, prompt engineering, website planning and building with Bolt
+- Workflow: AI-assisted development, prompt engineering, website planning and building.
 
 ## Selected Projects
 
 ### KIYA LEATHER
-Designed and developed a two-page website for a leather business concept, presenting its products and services.
+Designed and developed a four-page website for a leather business concept, presenting its products and services.
 
 [View live website](https://tanstack-start-ts.amenstudio.workers.dev/)
 
@@ -58,5 +58,5 @@ Strengthening my frontend development skills, learning full-stack development, a
 ## Connect
 
 - GitHub: [@amen-fetsum](https://github.com/amen-fetsum)
-- LinkedIn:
+- LinkedIn:(www.linkedin.com/in/amen-f-a2b817452)
 - Portfolio: 
