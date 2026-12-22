@@ -39,6 +39,6 @@ I am strengthening my full-stack development skills while building practical web
 
 Connect
 
-- GitHub: "@amen-fetsum"(https://github.com/amen-fetsum)
+- GitHub: [@amen-fetsum](https://github.com/amen-fetsum)
 - LinkedIn:
 - Portfolio: 
