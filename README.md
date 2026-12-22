@@ -58,5 +58,5 @@ Strengthening my frontend development skills, learning full-stack development, a
 ## Connect
 
 - GitHub: [@amen-fetsum](https://github.com/amen-fetsum)
-- LinkedIn:(www.linkedin.com/in/amen-f-a2b817452)
+- LinkedIn:[LinkedIn](https://www.linkedin.com/in/amen-f-a2b817452/)
 - Portfolio: 
