@@ -1,4 +1,4 @@
-Amen Fetsum
+## Amen Fetsum
 
 Web Designer · Frontend Developer · Aspiring Full-Stack Developer
 
@@ -6,38 +6,56 @@ I build responsive, user-focused websites and digital experiences. My work combi
 
 📍 Ethiopia
 
-Technical Skills
+## Technical Skills
 
 - Frontend: HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS
 - Programming: Java (basic)
 - Web Development: Responsive design, interactive user experiences, website architecture, inquiry forms, backend logic, and data handling
 - Workflow: AI-assisted development, prompt engineering, website planning and building with Bolt
 
-Selected Projects
+## Selected Projects
 
-- KIYA LEATHER — Website development.
-- artisan-leather — Digital showroom, built and deployed.
-- lumina-wellness-spa — Website development, built and deployed.
-- aura wellness spa — Website development, built and deployed.
+### KIYA LEATHER
+Designed and developed a two-page website for a leather business concept, presenting its products and services.
 
-Other Work and Exploration
+[View live website](https://tanstack-start-ts.amenstudio.workers.dev/)
 
-- SandyBiz — An AI-powered business platform concept.
-- LIQS / WIPS Lead Research System — An automation and research workflow using Make.com, Google Sheets, Apify, and Gemini to organize and qualify business leads, with quality control before research is marked complete.
+### artisan-leather
+Built and deployed an eight-page digital showroom presenting leather products, bags, and specialty gear.
 
-Learning
+[View live website](https://artisan-leather-co.amenstudio.workers.dev/)
 
-- Full-Stack Development — Coddy Tech (in progress)
-- Responsive Web Design — freeCodeCamp (in progress)
-- 5 Million Ethiopian Coders — Udacity (completed)
-- AI Fluency — Anthropic Academy (completed)
-- Foundations of Prompt Engineering — AWS Skill Builder (completed)
+### lumina-wellness-spa
+Built and deployed a seven-page website presenting a wellness and spa brand and its services.
 
-Current Direction
+[View live website](https://lumina-wellness-spa.amenstudio.workers.dev/)
 
-I am strengthening my full-stack development skills while building practical websites, improving my programming foundations, and exploring responsible ways to use AI in development workflows.
+### Aura Wellness Spa
+Developed and deployed a six-page website for a wellness and spa business concept.
 
-Connect
+[View live website](https://aura-wellness-spa.pages.dev/)
+
+## Other Projects
+
+### SandyBiz
+An AI-powered business monitoring platform concept focused on expenses, cash survival, and business financial health. Co-conceived the project and worked on its interface and login page.
+
+### LIQS/WIPS
+An automated business research workflow built using Make.com, Google Sheets, Apify, and Gemini. Includes a quality-control process for incomplete research.
+
+## Learning
+
+- 5 Million Ethiopian Coders — Udacity (Completed)
+- AI Fluency — Anthropic Academy (Completed)
+- Foundations of Prompt Engineering — AWS Skill Builder (Completed)
+- Full-Stack Development — Coddy Tech (In Progress)
+- Responsive Web Design — freeCodeCamp (In Progress)
+
+## Current Focus
+
+Strengthening my frontend development skills, learning full-stack development, and building practical digital solutions.
+
+## Connect
 
 - GitHub: [@amen-fetsum](https://github.com/amen-fetsum)
 - LinkedIn:
